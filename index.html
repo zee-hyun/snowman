@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>눈사람 만들기</title>
-<meta name="description" content="눈덩이를 굴리고, 쌓고, 꾸며서 나만의 눈사람을 만들어요. 점수도 시간 제한도 없어요.">
+<title>눈사람·눈오리 만들기</title>
+<meta name="description" content="눈덩이를 굴려서 눈사람을, 집게에 눈을 채워서 눈오리를 만들어요. 점수도 시간 제한도 없어요.">
 <meta name="theme-color" content="#a9d0ee">
 <!-- 탭 아이콘: 노란 털모자 눈사람 (SVG 를 못 쓰는 브라우저는 32px PNG) -->
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEHElEQVR4nLxXz28bRRT+ZvaH105sx3F/pFESV6EFpBLTiEsPHJBAqoqERG8VQnCAfwAJcQEUCTUXkOCMxBEELSilAtRWgkNRkTggYgUCIg1tAmkETfyjdmzv2rs7zIxx6jZr77hK+0krj/Z9O++b99688ejowLn54pBD/Nf48BgBjgJkH3YF7CYDcnzwY4TRD05Op0ptC2kPPlsonIDHPiKEjOI+gjG2Do28eio7fGFbwJlc/jgfXsQDBKN4VoggnyyUUrrnLYKQA3iAEJGgpj6lax57+V6ca2jiiDUvx78503CZ0c/nEKn2G/5LOgg7hnvAuHkdj1oLcmyzKJacKfQN7puCoS8BhHl4yJnD4erH2+8yW5/zd+elrS9w3+RMrsBU+Wl3EVn7Qwz46y0xerQ1j1uXv1t0DL9ar2BTV48GRR+YcC9vO287bjsXGPTXMO5eQT/QVYnUqyBduQSHNXvy0vZFUONF+Focuypg8sYMNkuralx7BssT7ytxlVNgJ57kbIWtxjmSqwjlCGwNP4fJ7AsYSUVx7doK/ri6jBPHn5G2C5e+xSOHD2Fy8iD+KdaxslYBfLV51SPgE5Rrrfx/ce4rvHP6Pfi+L583357F3JdfS1u53pRcVfSxDRnScPD04wdg2w4KhSJGR0dQ/+Z1VKMTGMg8gej4UXz3exl5RNBxzvVEH9uQoAITPy3nYVkR6byNRCIO0zTw8595yVF1LmftpxGlNBeDOoPd8DC2ZwDxaKsoKzzsf29UYUU0VF2CoqdcWmpFSPmCxmIMe2IRHBpNwPN8rOVr2Czb0i6EPJUd4TyCpfUy4jUPazVehwpLUxJgwcOgoUnnAppGkdk3GMh9mHN+WS0hChdVfmaGLi6c4CPNa+qxTAqqmMoMIWUyXgnhezFUgEUYktHgQN2cmcXG6XcDbcmYwfdCeA5CBZiUYTAa3AGJ0b0zirqI0HABoTWgETFZMG3vW290/S4e06GL5YVkITQCTY/xbeYG2spn5+QThErNhePuQgocRnCrFnwEVy9fQfX7HwJtha0GGgp9jrcV9i8B2d+NICYpVhuBtv2zM90+k2dCI2QbCt+ix+R6kyhKTYKFleIOGx1Kyudu5K4X5DdhARa+OYP0FCBg81rN131c5V0uDEs3ypJrK/U4kiOfzhcPUsLEH/yhbjSPF2LT87DX9JGyKI6MJxGzDGi0deh4vOdW7SYW/7qFkuNjo0FhaBrvmD0PpZLPyLRknM0VT/J87Chn1/VRKNfgerf3UswgmEga4D/QtVaIhV0U/GqpiVpH5Qt7KhnjYnamglHy/Kls6nzPy2nT9VAs1+8Q0Anz/xprdLkOCAHDiRh0/baAwMtpG92u5yIFDdflgnwpik8S6JCLh6Fr/KEwdb0jBd2v5/8BAAD//4QxMGgAAAAGSURBVAMAgbarC/h1hDgAAAAASUVORK5CYII=">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a9d0ee'/%3E%3Cellipse cx='32' cy='60' rx='17' ry='3.5' fill='%238fbbe0'/%3E%3Ccircle cx='32' cy='45' r='14.5' fill='%23fff' stroke='%23bcd0e6' stroke-width='2'/%3E%3Ccircle cx='32' cy='24' r='10.5' fill='%23fff' stroke='%23bcd0e6' stroke-width='2'/%3E%3Cpath d='M21.6 21.5a10.4 9.6 0 0 1 20.8 0z' fill='%23f5c242'/%3E%3Crect x='20.5' y='19.6' width='23' height='4.2' rx='2.1' fill='%23d9a21e'/%3E%3Ccircle cx='32' cy='11.4' r='3' fill='%23ffe08a'/%3E%3Ccircle cx='28.4' cy='26.6' r='1.7' fill='%232b2f3a'/%3E%3Ccircle cx='35.6' cy='26.6' r='1.7' fill='%232b2f3a'/%3E%3Cpath d='M32 28.6l7.5 1.6-7.5 1.4z' fill='%23f28c28'/%3E%3Ccircle cx='32' cy='42' r='1.8' fill='%23e0464f'/%3E%3Ccircle cx='32' cy='48.5' r='1.8' fill='%23e0464f'/%3E%3C/svg%3E">
 <!-- 링크 카드 썸네일 (공개 주소: zee-hyun/snowman 의 GitHub Pages) -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="눈사람 만들기">
-<meta property="og:description" content="눈덩이를 굴리고, 쌓고, 꾸며서 나만의 눈사람을 만들어요.">
+<meta property="og:title" content="눈사람·눈오리 만들기">
+<meta property="og:description" content="눈덩이를 굴려서 눈사람을, 집게에 눈을 채워서 눈오리를 만들어요.">
 <meta property="og:image" content="https://zee-hyun.github.io/snowman/og.png">
 <meta property="og:url" content="https://zee-hyun.github.io/snowman/">
 <meta name="twitter:card" content="summary_large_image">
@@ -39,6 +39,7 @@
   .steps li.on { background:#fff; color:var(--ink); box-shadow:0 2px 8px rgba(36,50,79,.12); }
   .steps li.on b { background:var(--pri); color:#fff; }
   .steps li.done b { background:#cfdcec; color:var(--ink); }
+  .steps[hidden] { display:none; }
   .topr { display:flex; gap:8px; }
   .round { width:40px; height:40px; border-radius:50%; border:0; background:rgba(255,255,255,.78); color:var(--ink);
            display:grid; place-items:center; cursor:pointer; padding:0; }
@@ -70,6 +71,16 @@
                  height:30px; padding:0 14px; cursor:pointer; touch-action:manipulation; }
   .tabs button[aria-selected="true"] { background:var(--pri); color:#fff; }
   .tabs[hidden], .ptools[hidden] { display:none; }
+  /* 집게 크기 슬라이드 바: 탭 줄과 같은 높이(38px)라야 단계가 바뀌어도 아래 막대 높이가 그대로 */
+  .sizer { display:flex; align-items:center; gap:10px; height:38px; padding:0 14px; border:1px solid var(--line); border-radius:11px;
+           background:var(--soft); font-size:13px; font-weight:700; color:var(--muted); }
+  .sizer[hidden] { display:none; }
+  .sizer input { -webkit-appearance:none; appearance:none; width:200px; height:6px; margin:0; border-radius:3px; background:#d6e1ee; outline:none; touch-action:none; cursor:pointer; }
+  .sizer input::-webkit-slider-thumb { -webkit-appearance:none; width:22px; height:22px; border-radius:50%; background:var(--pri); border:3px solid #fff; box-shadow:0 1px 4px rgba(36,50,79,.35); }
+  .sizer input::-moz-range-thumb { width:16px; height:16px; border-radius:50%; background:var(--pri); border:3px solid #fff; box-shadow:0 1px 4px rgba(36,50,79,.35); }
+  .item.clamp { cursor:pointer; touch-action:manipulation; background:var(--tint, var(--soft)); border-color:var(--tint-line, var(--line)); }   /* 칸 색 = 그 모양 집게 색 */
+  .item.clamp:hover { background:var(--tint, var(--soft)); filter:brightness(1.03); }
+  .item.clamp[aria-pressed="true"] { border-color:var(--pri); box-shadow:0 0 0 2px var(--pri) inset; }
   .ptools { display:flex; align-items:center; gap:12px; min-width:0; }
   .phint { margin:0; font-size:12.5px; color:var(--muted); }
   .item.bgtile { padding:3px; overflow:hidden; cursor:pointer; }
@@ -101,7 +112,16 @@
            box-shadow:0 18px 50px rgba(36,50,79,.22); }
   .panel.wide { width:min(760px,100%); }
   .panel h2 { margin:0 0 14px; font-size:20px; font-weight:800; letter-spacing:-.02em; }
-  #demo { width:120px; height:130px; display:block; margin:0 auto 8px; }
+  /* 시작 화면: 눈사람 / 눈오리 고르기 */
+  .modes { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:4px 0 4px; }
+  .mode { font:inherit; color:var(--ink); background:var(--soft); border:1.5px solid var(--line); border-radius:16px; padding:12px 6px 14px;
+          cursor:pointer; display:flex; flex-direction:column; align-items:center; gap:3px; touch-action:manipulation; }
+  .mode:hover { border-color:#9fb4d3; background:#eef4fb; }
+  .mode canvas { width:108px; height:117px; display:block; margin:0 0 4px; }
+  .mode b { font-size:17px; font-weight:800; letter-spacing:-.02em; }
+  .mode span { font-size:13px; color:var(--muted); }
+  .back { width:100%; margin:12px 0 0; }
+  .back[hidden] { display:none; }
   .panel h1 { margin:0 0 6px; font-size:28px; letter-spacing:-.03em; font-weight:800; }
   .panel p { margin:0 0 14px; color:var(--muted); font-size:15px; line-height:1.6; }
   .how { list-style:none; margin:0 0 18px; padding:12px 14px; border-radius:14px; background:var(--soft); display:grid; gap:8px;
@@ -133,6 +153,22 @@
   .cp-tag { display:inline-block; margin-right:5px; padding:0 7px; border:1px solid var(--line); border-radius:999px; font-weight:700; }
   .cp-slot { min-height:72px; line-height:0; overflow:hidden; }
   .cp-slot iframe { max-width:100%; }
+  /* 눈오리 모드 아래 막대의 쿠팡 링크 한 줄 (만들기·사진 단계 둘 다 보여서 막대 높이가 안 변한다) */
+  /* 링크 뒤에 대가성 문구를 이어 쓴다 (휴대폰에서 두 줄로 끝나게) */
+  .cp-bar { display:block; margin:8px 0 0; line-height:1.55; color:var(--muted); }
+  .cp-bar[hidden] { display:none; }
+  .cp-bar a { display:inline-flex; align-items:center; gap:6px; margin-right:10px; vertical-align:middle; font-size:13px; font-weight:800; color:var(--ink); text-decoration:none; touch-action:manipulation; }
+  .cp-bar a:hover { text-decoration:underline; }
+  .cp-bar a canvas { width:22px; height:22px; flex:none; }
+  .cp-bar-note { font-size:11.5px; vertical-align:middle; }
+  .cp-bar .cp-tag { font-size:11px; }
+  .cp-link { display:flex; align-items:center; gap:12px; padding:10px 14px; border:1px solid #f3dfa8; border-radius:14px; background:#fffaf0;
+             color:var(--ink); text-decoration:none; text-align:left; touch-action:manipulation; }
+  .cp-link[hidden] { display:none; }
+  .cp-link:hover { background:#fff4dc; }
+  .cp-link canvas { width:48px; height:48px; flex:none; }
+  .cp-link b { display:block; font-size:15px; font-weight:800; }
+  .cp-link small { display:block; margin-top:2px; font-size:12.5px; color:var(--muted); }
   .panel .cp-data { margin:6px 0 0; font-size:11px; line-height:1.45; color:#8a94a8; }
 
   @media (max-width:760px) {
@@ -150,13 +186,18 @@
     .steps li:not(.on) { padding:0 6px; }
     .steps li:not(.on) span { display:none; }   /* 좁은 화면에선 지금 단계만 이름까지 */
     .ptools { flex:1; justify-content:space-between; }
+    .sizer { flex:1; }
+    .sizer input { flex:1; width:auto; }
+    .cp-bar { margin-top:6px; }
+    .cp-bar a { margin-right:6px; }
+    .cp-bar-note { font-size:10.5px; }
   }
   @media (hover:none) { .pc-only { display:none; } }
   @media (hover:hover) { .touch-only { display:none; } }
 </style>
 </head>
 <body>
-<canvas id="cv" aria-label="눈사람을 만드는 눈밭"></canvas>
+<canvas id="cv" aria-label="눈사람과 눈오리를 만드는 눈밭"></canvas>
 <canvas id="fx" aria-hidden="true"></canvas>
 
 <header class="top off" id="top">
@@ -166,7 +207,14 @@
     <li data-p="decorate"><b>3</b><span>꾸미기</span></li>
     <li data-p="photo"><b>4</b><span>사진</span></li>
   </ol>
+  <ol class="steps" id="stepsDuck" hidden>
+    <li data-p="duck"><b>1</b><span>만들기</span></li>
+    <li data-p="photo"><b>2</b><span>사진</span></li>
+  </ol>
   <div class="topr">
+    <button class="round" id="homeBtn" type="button" aria-label="처음 화면 (눈사람·눈오리 고르기)" title="처음 화면">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg>
+    </button>
     <button class="round" id="themeBtn" type="button" aria-label="배경 바꾸기" title="배경 바꾸기">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/></svg>
     </button>
@@ -186,6 +234,9 @@
       <div class="deco hide" id="deco">
         <div class="tabrow">
           <div class="tabs" id="tabs" role="tablist" aria-label="꾸미기 물건 종류"></div>
+          <label class="sizer" id="sizer" hidden>
+            <span>작게</span><input type="range" id="sizeSlider" min="0.35" max="1.6" step="0.01" value="0.72" aria-label="집게 크기"><span>크게</span>
+          </label>
           <p class="hint" id="decoHint">끌어서 붙여요. 붙인 걸 톡 누르면 색이 바뀌고, 밖으로 빼면 떨어져요.</p>
           <div class="ptools" id="ptools" hidden>
             <button class="tool" id="greetBtn" type="button">
@@ -195,6 +246,7 @@
           </div>
         </div>
         <div class="shelf" id="shelf"></div>
+        <p class="cp-bar" id="cpBar" hidden><a id="cpBarLink" href="#" target="_blank" rel="sponsored noopener"><canvas id="cpBarIcon" width="96" height="96" aria-hidden="true"></canvas>진짜 눈오리 집게 보러 가기 ›</a><span class="cp-bar-note"><span class="cp-tag">광고</span>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
       </div>
     </div>
     <div class="actions">
@@ -208,16 +260,14 @@
 
 <div class="overlay" id="startScreen">
   <div class="panel">
-    <canvas id="demo" width="240" height="260" aria-hidden="true"></canvas>
-    <h1>눈사람 만들기</h1>
-    <p>눈덩이를 굴리고, 쌓고, 꾸며서<br>나만의 눈사람을 만들어요.</p>
-    <ol class="how">
-      <li><b>1</b>눈밭에서 눈덩이 굴리기</li>
-      <li><b>2</b>눈덩이 쌓기</li>
-      <li><b>3</b>모자랑 목도리로 꾸미기</li>
-    </ol>
-    <button class="btn big" id="startBtn" type="button">만들러 가기</button>
+    <h1>눈사람·눈오리 만들기</h1>
+    <p>무엇을 만들어 볼까요?</p>
+    <div class="modes">
+      <button class="mode" id="startBtn" type="button"><canvas id="demo" width="240" height="260" aria-hidden="true"></canvas><b>눈사람 만들기</b><span>굴리고, 쌓고, 꾸미기</span></button>
+      <button class="mode" id="duckBtn" type="button"><canvas id="demoDuck" width="240" height="260" aria-hidden="true"></canvas><b>눈오리 만들기</b><span>집게에 눈을 채워서 뽁</span></button>
+    </div>
     <p class="small">점수도 시간 제한도 없어요. 배경은 오른쪽 위에서 바꿀 수 있어요.<br><span class="pc-only">마우스로 누르고 끌면 돼요.</span><span class="touch-only">손가락으로 누르고 끌면 돼요.</span></p>
+    <button class="btn sub back" id="startClose" type="button" hidden>하던 것 계속하기</button>
   </div>
 </div>
 
@@ -251,8 +301,9 @@
     </div>
     <aside class="cp" id="cp" aria-label="광고" hidden>
       <p class="cp-note"><span class="cp-tag">광고</span>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <a class="cp-link" id="cpDuck" href="#" target="_blank" rel="sponsored noopener" hidden><canvas id="cpDuckIcon" width="96" height="96" aria-hidden="true"></canvas><span><b>진짜 눈오리 집게도 있어요</b><small>쿠팡에서 보기 ›</small></span></a>
       <div class="cp-slot" id="cpSlot"></div>
-      <p class="cp-data">광고를 불러올 때 이 페이지 주소, 화면 크기 같은 정보가 쿠팡에 전달되고 쿠팡 쿠키가 쓰일 수 있어요.</p>
+      <p class="cp-data" id="cpData">광고를 불러올 때 이 페이지 주소, 화면 크기 같은 정보가 쿠팡에 전달되고 쿠팡 쿠키가 쓰일 수 있어요.</p>
     </aside>
   </div>
 </div>
@@ -853,6 +904,7 @@ const st = {
   dusk: 0, hopT: 99, doneT: 0, bubble: null, lineIdx: -1,
   smoke: [], smokeT: 0, shoot: [], works: [], fxT: 0, stampHit: false, sleighPass: -1, nameTarget: null, capturing: false,
   noGrow: 0, toldTrack: false, toldDeco: false, toldArm: false, crunchAcc: 0, lastCrunch: 0, fadeAcc: 0, fxDirty: false,
+  mode: 'snowman', ducks: [], clampShape: 'duck', clampSize: 0.72, scooped: false, sizePreviewT: -9,   // 눈오리 모드
 };
 
 // ---------- 소리 (WebAudio 로 만든 짧은 효과음) ----------
@@ -889,6 +941,26 @@ const sfx = {
   chime() { if (!AC || muted) return; const t = AC.currentTime; [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(t + i * 0.1, 'triangle', f, f, 0.5, 0.05)); },
   boom() { if (!AC || muted) return; const t = AC.currentTime; noise(t, 0.4, 'lowpass', 380, 0.8, 0.09, 0.01); tone(t, 'sine', 110, 45, 0.3, 0.06); },
   jingle() { if (!AC || muted) return; const t = AC.currentTime; for (let i = 0; i < 6; i++) tone(t + i * 0.08, 'triangle', rand(2200, 3100), rand(2200, 3100), 0.12, 0.018); },
+  quack(f = 1) {   // 꽥: 톱니파를 좁은 대역으로 걸러 코맹맹이 소리
+    if (!AC || muted) return; const t = AC.currentTime;
+    const o = AC.createOscillator(); o.type = 'sawtooth';
+    o.frequency.setValueAtTime(640 * f, t); o.frequency.exponentialRampToValueAtTime(390 * f, t + 0.14);
+    const bp = AC.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1350 * f; bp.Q.value = 2.4;
+    o.connect(bp).connect(envGain(t, 0.012, 0.16, 0.15)); o.start(t); o.stop(t + 0.22);
+  },
+  beat() { if (!AC || muted) return; const t = AC.currentTime; tone(t, 'sine', 120, 70, 0.12, 0.2); tone(t + 0.17, 'sine', 110, 65, 0.12, 0.16); },
+  growl(f = 1) { if (!AC || muted) return; const t = AC.currentTime; tone(t, 'triangle', 260 * f, 170 * f, 0.18, 0.09); noise(t, 0.12, 'lowpass', 500, 0.8, 0.04); },
+  boing(f = 1) { if (!AC || muted) return; const t = AC.currentTime; tone(t, 'sine', 360 * f, 880 * f, 0.13, 0.12); tone(t + 0.1, 'sine', 420 * f, 980 * f, 0.1, 0.07); },
+  twinkle(f = 1) { if (!AC || muted) return; const t = AC.currentTime; tone(t, 'triangle', 1568 * f, 1568 * f, 0.1, 0.05); tone(t + 0.07, 'triangle', 2093 * f, 2093 * f, 0.18, 0.045); },
+  meow(f = 1) {   // 야옹: 올라갔다 내려오는 소리를 코맹맹이로
+    if (!AC || muted) return; const t = AC.currentTime;
+    const o = AC.createOscillator(); o.type = 'triangle';
+    o.frequency.setValueAtTime(520 * f, t); o.frequency.exponentialRampToValueAtTime(880 * f, t + 0.11); o.frequency.exponentialRampToValueAtTime(470 * f, t + 0.34);
+    const bp = AC.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1500 * f; bp.Q.value = 1.6;
+    o.connect(bp).connect(envGain(t, 0.03, 0.2, 0.33)); o.start(t); o.stop(t + 0.42);
+  },
+  full() { if (!AC || muted) return; const t = AC.currentTime; tone(t, 'triangle', 880, 880, 0.09, 0.05); tone(t + 0.08, 'triangle', 1318.5, 1318.5, 0.16, 0.05); },
+  plop() { if (!AC || muted) return; const t = AC.currentTime; tone(t, 'sine', 300, 120, 0.12, 0.16); tone(t + 0.02, 'triangle', 700, 1100, 0.07, 0.05); },
 };
 const ICON_ON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
 const ICON_OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>';
@@ -1208,6 +1280,11 @@ function layout() {
     grid[j * gw + i] = v;
   }
   makeFlakes(); makeStars();
+  if (old.W) for (const k of st.ducks) {   // 눈오리는 눈밭 안의 같은 비율 자리로 (크기는 rMax 를 따라 다시 그린다)
+    k.x = clamp(k.x * W / old.W, 16, W - 16);
+    k.y = clamp(horizon + (k.y - old.horizon) / Math.max(1, old.fieldBottom - old.horizon) * (fieldBottom - horizon), poseTop(), fieldBottom - 4);
+    k.cache = null; keepOnScreen(k);
+  }
   if (old.W && (st.balls.length || st.done.length)) {
     const kr = rMax / old.rMax;
     st.drag = null; finishTweens();
@@ -1251,6 +1328,7 @@ function setTheme(id) {
   if (st.phase === 'photo') st.doneT = 0;   // 사진 단계에서 바꾸면 새 배경의 효과를 처음부터
   if (st.phase === 'roll') for (const b of st.balls) clampRoll(b);
   for (const d of st.done) if (d.pos) d.pos.y = Math.max(d.pos.y, poseTop());   // 호수 위에 서 있지 않게
+  for (const k of st.ducks) k.y = Math.max(k.y, poseTop());
   document.querySelectorAll('.theme, .bgtile').forEach(b => b.setAttribute('aria-pressed', (b.dataset.theme || b.dataset.id) === theme.id ? 'true' : 'false'));
 }
 
@@ -1579,6 +1657,415 @@ function hop(first) {
 function hopOf(t) { return t >= 0 && t < 1.1 ? -Math.abs(Math.sin(t * Math.PI * 2.7)) * 18 * S * (1 - t / 1.1) : 0; }
 function hopOffset() { return hopOf(st.hopT); }
 
+// ---------- 눈오리 (집게로 찍어 내기) ----------
+// 눈밭을 누른 채 끌면 집게에 눈이 차고, 손을 떼면 그 자리에 찍혀 나온다.
+// 꽉 채우면 매끈하고, 덜 채우면 덜 뭉친 눈처럼 엉성하게 나온다 (실패가 아니라 모양 차이). 최대 MAXD 개.
+const MAXD = 20;
+const DECO_HINT = '끌어서 붙여요. 붙인 걸 톡 누르면 색이 바뀌고, 밖으로 빼면 떨어져요.';
+const DUCK_HINT = '눈밭을 누른 채 끌면 집게에 눈이 차요. 손을 떼면 뽁! 아래 막대로 끌어 놓으면 부서져요.';
+// 집게 크기: 슬라이드 바로 0.35 ~ 1.6 (rMax 의 몇 배 높이). 처음엔 0.72. 이름으로도 부를 수 있다 (썸네일 도구용)
+const DUCK_SIZES = { small: 0.42, medium: 0.72, big: 1.1, max: 1.6 };
+function sizeK(size) { return typeof size === 'number' ? size : (DUCK_SIZES[size] || DUCK_SIZES.medium); }
+function duckPitch(size) { return 1.1 * Math.pow(0.72 / sizeK(size), 0.35); }   // 작을수록 높은 소리
+function mDot(c, x, y, r) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); }
+function mCurve(c, x0, y0, cx, cy, x1, y1) { c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo(cx, cy, x1, y1); c.stroke(); }
+function heartPath(c) {
+  c.moveTo(0, -0.02);
+  c.bezierCurveTo(0.58, -0.36, 0.62, -0.86, 0.3, -0.96); c.bezierCurveTo(0.12, -1.0, 0.02, -0.9, 0, -0.8);
+  c.bezierCurveTo(-0.02, -0.9, -0.12, -1.0, -0.3, -0.96); c.bezierCurveTo(-0.62, -0.86, -0.58, -0.36, 0, -0.02);
+  c.closePath();
+}
+function starPath(c) {   // 꼭짓점이 둥근 통통한 별. 아래 두 꼭짓점이 바닥에 닿는다
+  const R = 0.553, cy = -0.447, pts = [];
+  for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5, r = i % 2 ? R * 0.5 : R; pts.push([Math.sin(a) * r, cy - Math.cos(a) * r]); }
+  const mid = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], m0 = mid(pts[9], pts[0]);
+  c.moveTo(m0[0], m0[1]);
+  for (let i = 0; i < 10; i++) { const p = pts[i], q = pts[(i + 1) % 10]; c.arcTo(p[0], p[1], q[0], q[1], i % 2 ? 0.05 : 0.09); }
+  c.closePath();
+}
+function inner(c, path, k, cy) { c.save(); c.translate(0, cy); c.scale(k, k); c.translate(0, -cy); c.beginPath(); path(c); c.restore(); c.stroke(); }   // 안쪽 테두리 선
+function catEar(c, s) { c.moveTo(0.36 * s, -0.55); c.lineTo(0.31 * s, -0.97); c.lineTo(0.06 * s, -0.73); c.closePath(); }
+// 틀 모양: 높이 1, 바닥 가운데가 원점, 오른쪽을 본다. parts 는 덩어리별 경로(겹쳐 그려서 하나로 보이게),
+// details 는 눌린 자국(눈·날개 같은 선), box 는 좌우 끝, color 는 집게 색, say·snd 는 톡 눌렀을 때 말과 소리
+const MOLDS = {
+  duck: {
+    short: '오리', name: '눈오리', unit: '마리', say: '꽥!', snd: 'quack', pitch: 1, box: [-0.7, 0.74], color: '#ffc94a',
+    parts: [
+      c => c.ellipse(-0.04, -0.3, 0.5, 0.3, 0, 0, TAU),
+      c => { c.moveTo(-0.36, -0.42); c.quadraticCurveTo(-0.6, -0.47, -0.67, -0.69); c.quadraticCurveTo(-0.46, -0.62, -0.27, -0.55); c.closePath(); },
+      c => c.ellipse(0.55, -0.68, 0.16, 0.075, 0, 0, TAU),
+      c => c.arc(0.26, -0.72, 0.25, 0, TAU),
+    ],
+    details(c) {
+      mDot(c, 0.33, -0.78, 0.04);
+      mCurve(c, -0.32, -0.4, -0.06, -0.17, 0.18, -0.4);
+      mCurve(c, 0.44, -0.68, 0.56, -0.664, 0.69, -0.68);
+    },
+  },
+  heart: {
+    short: '하트', name: '하트', unit: '개', say: '두근!', snd: 'beat', pitch: 1, box: [-0.6, 0.6], color: '#ff6b7a', pulse: true,
+    parts: [heartPath],
+    details(c) { inner(c, heartPath, 0.74, -0.5); },
+  },
+  bear: {
+    short: '곰', name: '곰', unit: '마리', say: '곰!', snd: 'growl', pitch: 1, box: [-0.5, 0.5], color: '#c98b5a',
+    parts: [c => c.arc(0, -0.44, 0.44, 0, TAU), c => c.arc(-0.33, -0.8, 0.16, 0, TAU), c => c.arc(0.33, -0.8, 0.16, 0, TAU)],
+    details(c) {
+      for (const sx of [-1, 1]) { c.beginPath(); c.arc(0.33 * sx, -0.8, 0.075, 0, TAU); c.stroke(); mDot(c, 0.17 * sx, -0.53, 0.045); }
+      c.beginPath(); c.ellipse(0, -0.31, 0.19, 0.135, 0, 0, TAU); c.stroke();
+      c.beginPath(); c.ellipse(0, -0.37, 0.06, 0.042, 0, 0, TAU); c.fill();
+      mCurve(c, -0.075, -0.255, -0.035, -0.225, 0, -0.28); mCurve(c, 0, -0.28, 0.035, -0.225, 0.075, -0.255);
+    },
+  },
+  penguin: {
+    short: '펭귄', name: '펭귄', unit: '마리', say: '꽉!', snd: 'quack', pitch: 0.78, box: [-0.42, 0.42], color: '#5b8def',
+    parts: [
+      c => c.ellipse(0, -0.47, 0.31, 0.46, 0, 0, TAU),
+      c => c.ellipse(-0.3, -0.44, 0.075, 0.2, 0.4, 0, TAU), c => c.ellipse(0.3, -0.44, 0.075, 0.2, -0.4, 0, TAU),
+      c => c.ellipse(-0.12, -0.03, 0.12, 0.045, 0, 0, TAU), c => c.ellipse(0.12, -0.03, 0.12, 0.045, 0, 0, TAU),
+    ],
+    details(c) {
+      c.beginPath(); c.ellipse(0, -0.4, 0.2, 0.3, 0, 0, TAU); c.stroke();
+      mDot(c, -0.1, -0.73, 0.04); mDot(c, 0.1, -0.73, 0.04);
+      c.beginPath(); c.moveTo(-0.055, -0.665); c.lineTo(0.055, -0.665); c.lineTo(0, -0.6); c.closePath(); c.fill();
+    },
+  },
+  dino: {   // 둥근 아기 공룡 (오른쪽을 봄)
+    short: '공룡', name: '공룡', unit: '마리', say: '크앙!', snd: 'growl', pitch: 0.75, box: [-0.76, 0.56], color: '#4cc38a',
+    parts: [
+      c => c.ellipse(-0.05, -0.34, 0.37, 0.29, 0, 0, TAU),
+      c => { c.moveTo(-0.3, -0.5); c.quadraticCurveTo(-0.62, -0.4, -0.75, -0.1); c.quadraticCurveTo(-0.5, -0.17, -0.27, -0.2); c.closePath(); },
+      c => c.ellipse(0.15, -0.56, 0.15, 0.2, 0.3, 0, TAU),
+      c => c.ellipse(0.3, -0.75, 0.25, 0.2, 0, 0, TAU),
+      c => c.ellipse(-0.15, -0.06, 0.1, 0.07, 0, 0, TAU), c => c.ellipse(0.1, -0.06, 0.1, 0.07, 0, 0, TAU),
+      c => c.ellipse(0.28, -0.43, 0.07, 0.035, 0.6, 0, TAU),
+      ...[[-0.3, -0.58], [-0.12, -0.65], [0.05, -0.72]].map(([x, y]) => c => { c.moveTo(x - 0.065, y + 0.04); c.lineTo(x, y - 0.08); c.lineTo(x + 0.065, y + 0.04); c.closePath(); }),
+    ],
+    details(c) {
+      mDot(c, 0.35, -0.8, 0.038); mDot(c, 0.5, -0.78, 0.016);
+      mCurve(c, 0.32, -0.67, 0.42, -0.63, 0.52, -0.68);
+      mCurve(c, -0.05, -0.16, 0.14, -0.26, 0.18, -0.44);
+    },
+  },
+  rabbit: {
+    short: '토끼', name: '토끼', unit: '마리', say: '깡총!', snd: 'boing', pitch: 1, box: [-0.4, 0.4], color: '#ff9ccd',
+    parts: [
+      c => c.ellipse(0, -0.35, 0.37, 0.34, 0, 0, TAU),
+      c => c.ellipse(-0.14, -0.77, 0.095, 0.22, -0.14, 0, TAU), c => c.ellipse(0.14, -0.77, 0.095, 0.22, 0.14, 0, TAU),
+    ],
+    details(c) {
+      c.beginPath(); c.ellipse(-0.14, -0.76, 0.04, 0.14, -0.14, 0, TAU); c.stroke();
+      c.beginPath(); c.ellipse(0.14, -0.76, 0.04, 0.14, 0.14, 0, TAU); c.stroke();
+      mDot(c, -0.13, -0.41, 0.042); mDot(c, 0.13, -0.41, 0.042); mDot(c, 0, -0.31, 0.03);
+      mCurve(c, -0.075, -0.25, -0.035, -0.22, 0, -0.28); mCurve(c, 0, -0.28, 0.035, -0.22, 0.075, -0.25);
+    },
+  },
+  star: {
+    short: '별', name: '별', unit: '개', say: '반짝!', snd: 'twinkle', pitch: 1, box: [-0.53, 0.53], color: '#ff9f43', pulse: true,
+    parts: [starPath],
+    details(c) { inner(c, starPath, 0.66, -0.447); },
+  },
+  cat: {
+    short: '고양이', name: '고양이', unit: '마리', say: '야옹!', snd: 'meow', pitch: 1, box: [-0.42, 0.42], color: '#9b87f5',
+    parts: [c => c.ellipse(0, -0.4, 0.4, 0.36, 0, 0, TAU), c => catEar(c, -1), c => catEar(c, 1)],
+    details(c) {
+      for (const s of [-1, 1]) {
+        c.beginPath(); c.moveTo(0.3 * s, -0.62); c.lineTo(0.28 * s, -0.84); c.lineTo(0.13 * s, -0.7); c.stroke();
+        mDot(c, 0.15 * s, -0.45, 0.045);
+        mCurve(c, 0.2 * s, -0.33, 0.29 * s, -0.34, 0.38 * s, -0.31); mCurve(c, 0.2 * s, -0.29, 0.29 * s, -0.27, 0.37 * s, -0.23);
+      }
+      c.beginPath(); c.moveTo(-0.04, -0.37); c.lineTo(0.04, -0.37); c.lineTo(0, -0.33); c.closePath(); c.fill();
+      mCurve(c, -0.08, -0.28, -0.04, -0.25, 0, -0.32); mCurve(c, 0, -0.32, 0.04, -0.25, 0.08, -0.28);
+    },
+  },
+};
+// 눈 덩어리 하나를 단위 크기로 그린다 (lw = 화면 1px 의 단위 길이, detail = 눌린 자국 진하기).
+// 선반 아이콘·시작 화면·눈오리 모두 이걸 쓴다
+function paintMold(c, m, lw, specks, detail = 1) {
+  c.lineJoin = 'round'; c.lineCap = 'round';
+  c.strokeStyle = '#b9cce2'; c.lineWidth = lw * 3;
+  for (const p of m.parts) { c.beginPath(); p(c); c.stroke(); }   // 바깥선 먼저, 그 위에 흰 덩어리를 덮어 겹친 곳의 선을 지운다
+  c.fillStyle = '#ffffff';
+  for (const p of m.parts) { c.beginPath(); p(c); c.fill(); }
+  c.save(); c.globalCompositeOperation = 'source-atop';   // 이미 그린 눈 위에만: 오른쪽 아래로 갈수록 살짝 그늘
+  const g = c.createLinearGradient(-0.45, -1, 0.45, 0);
+  g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(0.55, 'rgba(214,227,241,0.35)'); g.addColorStop(1, 'rgba(172,196,224,0.62)');
+  c.fillStyle = g; c.fillRect(-1, -1.1, 2, 1.2);
+  c.fillStyle = '#d3e0ee';
+  for (const [u, v, r] of specks) mDot(c, u, v, r);
+  c.strokeStyle = '#aec2da'; c.fillStyle = '#8ea3bd'; c.lineWidth = lw * 1.8; c.globalAlpha = detail;
+  if (detail > 0.02) m.details(c);
+  c.restore();
+}
+function duckH(size) { return rMax * sizeK(size); }
+function keepOnScreen(k) {   // 큰 눈오리도 화면 밖으로 삐져나가지 않게 (좌우 끝 + 여유 4px)
+  const m = MOLDS[k.shape], H = duckH(k.size) * duckS(k.y), l = (k.dir > 0 ? -m.box[0] : m.box[1]) * H, r = (k.dir > 0 ? m.box[1] : -m.box[0]) * H;
+  k.x = l + r + 8 >= W ? W / 2 : clamp(k.x, l + 4, W - r - 4);
+}
+function duckS(y) { return clamp(1 - (gy - y) / Math.max(1, gy - poseTop()) * 0.45, 0.55, 1.05); }   // 뒤(위)에 둘수록 작게
+function scoopNeed(size, y) { const h = duckH(size) * duckS(y); return 1.6 * h * h; }   // 집게 하나를 채우는 눈의 양 (가로로 약 5h 끌면 가득)
+function resetDucks() {
+  st.ducks = []; st.balls = []; st.items = []; st.done = []; st.falling = []; st.flights = []; st.tweens = []; st.main = null; st.bubble = null;
+  st.scooped = false;
+  tctx.setTransform(1, 0, 0, 1, 0, 0); tctx.clearRect(0, 0, track.width, track.height);
+  for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) grid[j * gw + i] = (j + 0.5) * CELL > horizon ? 1 : 0;
+}
+let duckSeq = 0;
+function makeDuck(shape, size, x, y, dir, fill) {
+  const m = MOLDS[shape], k = { id: ++duckSeq, shape, size, x, y, dir, fill: Math.min(1, fill), crumbs: [], specks: [], seed: Math.random() * 1e9, wobT: 9, bubble: null, born: 0, cache: null };
+  for (let i = 0; i < 5; i++) k.specks.push([rand(m.box[0] * 0.6, m.box[1] * 0.6), rand(-0.85, -0.12), rand(0.012, 0.022)]);
+  const rough = 1 - k.fill;
+  if (rough > 0) for (let i = 0; i < 2 + Math.round(rough * 12); i++) {   // 덜 뭉친 만큼 발치에 눈가루
+    const side = Math.random() < 0.5 ? -1 : 1;
+    k.crumbs.push({ u: side > 0 ? rand(m.box[1] - 0.15, m.box[1] + 0.22) : rand(m.box[0] - 0.22, m.box[0] + 0.15), v: rand(-0.02, 0.05), r: rand(0.018, 0.045 + rough * 0.03) });
+  }
+  st.ducks.push(k);
+  return k;
+}
+// 덜 채운 눈오리: 가장자리를 잘게 갉고(부스러짐), 군데군데 눈 뭉치를 붙이고(삐져나옴), 속에 거친 결을 넣는다.
+// 큰 조각이 빠지면 깨진 쿠키처럼 보여서, 작은 자국을 많이 낸다
+function roughen(c, cvs, k, U) {
+  const rough = 1 - k.fill, w = cvs.width, h = cvs.height, rnd = rng(k.seed), R = (a, b) => a + rnd() * (b - a);
+  const a = c.getImageData(0, 0, w, h).data, edge = [], inside = [];
+  for (let y = 2; y < h - 2; y += 2) for (let x = 2; x < w - 2; x += 2) {
+    const i = (y * w + x) * 4 + 3; if (a[i] < 60) continue;
+    if (a[i - 8] < 60 || a[i + 8] < 60 || a[i - w * 8] < 60 || a[i + w * 8] < 60) edge.push([x, y]); else inside.push([x, y]);
+  }
+  if (!edge.length) return;
+  const pick = list => list[Math.floor(rnd() * list.length)];
+  c.save(); c.setTransform(1, 0, 0, 1, 0, 0);
+  c.globalCompositeOperation = 'destination-out'; c.fillStyle = '#000';
+  const n = Math.round(edge.length * (0.18 + rough * 0.55));
+  for (let i = 0; i < n; i++) { const [x, y] = pick(edge); mDot(c, x + R(-1.5, 1.5), y + R(-1.5, 1.5), U * R(0.012, 0.022 + rough * 0.05)); }
+  c.globalCompositeOperation = 'source-over'; c.fillStyle = '#ffffff'; c.strokeStyle = '#c3d3e6'; c.lineWidth = Math.max(1, U / 90);
+  for (let i = 0; i < n * 0.3; i++) {
+    const [x, y] = pick(edge), r = U * R(0.012, 0.02 + rough * 0.03);
+    c.beginPath(); c.arc(x + R(-2, 2), y + R(-2, 2), r, 0, TAU); c.fill(); c.stroke();
+  }
+  c.globalCompositeOperation = 'source-atop';
+  for (let i = 0; i < 30 + rough * 140 && inside.length; i++) {
+    const [x, y] = pick(inside);
+    c.fillStyle = `rgba(150,176,208,${R(0.12, 0.3).toFixed(2)})`; mDot(c, x + R(-2, 2), y + R(-2, 2), U * R(0.005, 0.013));
+  }
+  c.restore();
+}
+// 눈오리 그림은 하나씩 따로 그려 두고, 매 프레임엔 크기·기울기만 바꿔 붙인다
+function duckCache(k) {
+  const h = duckH(k.size), U = Math.max(8, h * 1.08 * DPR), key = Math.round(U * 10);
+  if (k.cache && k.cache.key === key) return k.cache;
+  const m = MOLDS[k.shape], w = Math.ceil(U * 1.75), hh = Math.ceil(U * 1.18), ox = w / 2, oy = U * 1.09;
+  const cvs = document.createElement('canvas'); cvs.width = w; cvs.height = hh;
+  const c = cvs.getContext('2d');
+  const rough = 1 - k.fill;
+  c.setTransform(U * (1 + rough * 0.06), 0, 0, U * (1 - rough * 0.12), ox, oy);   // 덜 뭉치면 살짝 주저앉는다
+  paintMold(c, m, 1 / U, k.specks, clamp((k.fill - 0.35) / 0.65, 0, 1));          // 눌린 자국도 덜 찍힌다
+  if (rough > 0) roughen(c, cvs, k, U);
+  k.cache = { cv: cvs, U, ox, oy, key };
+  return k.cache;
+}
+function duckPose(k) {   // 지금 그릴 크기·흔들림
+  const s = duckS(k.y), b = clamp(k.born / 0.32, 0, 1), pop = 1 + 2.7 * (b - 1) ** 3 + 1.7 * (b - 1) ** 2;   // 뽁 하고 커지며 나온다
+  let rot = 0, hop = 0, pulse = 1;
+  const t = k.wobT;
+  if (t >= 0 && t < 0.7) {
+    const f = 1 - t / 0.7;
+    if (MOLDS[k.shape].pulse) pulse = 1 + 0.12 * Math.max(0, Math.sin(t * TAU / 0.34)) * f;   // 하트·별은 두근두근
+    else { rot = Math.sin(t * 22) * 0.17 * f; hop = -Math.abs(Math.sin(t * 9)) * 7 * S * f; }   // 나머지는 뒤뚱
+  }
+  return { s, k: s * (0.55 + 0.45 * pop) * pulse, rot, hop, h: duckH(k.size) };
+}
+function duckAt(px, py) {   // 앞(아래)에 있는 것부터
+  for (const k of [...st.ducks].sort((a, b) => b.y - a.y)) {
+    const p = duckPose(k), m = MOLDS[k.shape], H = p.h * p.s;
+    const x0 = k.x + (k.dir > 0 ? m.box[0] : -m.box[1]) * H, x1 = k.x + (k.dir > 0 ? m.box[1] : -m.box[0]) * H;
+    if (px >= x0 - 6 && px <= x1 + 6 && py >= k.y - H * 1.02 - 6 && py <= k.y + 8) return k;
+  }
+  return null;
+}
+function drawDuck(c, k) {
+  const p = duckPose(k), m = MOLDS[k.shape], H = p.h * p.k, ca = duckCache(k);
+  const off = st.drag && st.drag.kind === 'duck' && st.drag.duck === k && st.drag.over;   // 막대 위로 끌고 있으면 흐리게 (놓으면 부서짐)
+  c.save(); if (off) c.globalAlpha = 0.45 + 0.15 * Math.sin(st.time * 18);
+  c.fillStyle = C.shadow; ellipse(c, k.x, k.y, (m.box[1] - m.box[0]) * 0.42 * H, 0.075 * H);
+  c.fillStyle = '#ffffff'; c.strokeStyle = 'rgba(140,165,200,.5)'; c.lineWidth = 1;
+  for (const cr of k.crumbs) { c.beginPath(); c.arc(k.x + cr.u * H * k.dir, k.y + cr.v * H - cr.r * H * 0.5, cr.r * H, 0, TAU); c.fill(); c.stroke(); }
+  c.translate(k.x, k.y + p.hop); c.rotate(p.rot);
+  const f = H / ca.U; c.scale(k.dir * f, f);
+  c.drawImage(ca.cv, -ca.ox, -ca.oy);
+  c.restore();
+}
+function drawDucks(c) { for (const k of [...st.ducks].sort((a, b) => a.y - b.y)) drawDuck(c, k); }
+// 집게: 손잡이 두 갈래 + 위에서 본 반쪽 틀. 틀 안에 눈이 아래부터 차오른다
+let cupCv = null;
+function drawClamp(c, x, y, shape, hpx, dir, fill, alpha) {
+  const m = MOLDS[shape], hs = x > W - hpx * 1.7 ? -1 : 1, lw = Math.max(4, hpx * 0.1);
+  const col = m.color, dark = shade(col, -0.22), rim = shade(col, -0.08), cav = shade(col, 0.62);   // 집게 색은 모양마다
+  c.save(); c.globalAlpha = alpha; c.lineCap = 'round';
+  const px = x + hs * hpx * 0.36, py = y - hpx * 0.8;   // 집게 뿌리 (틀 위쪽)
+  const e1 = [px + hs * hpx * 0.7, py - hpx * 0.95], e2 = [px + hs * hpx * 1.0, py - hpx * 0.6];
+  c.strokeStyle = dark; c.lineWidth = lw + 3;
+  for (const e of [e1, e2]) { c.beginPath(); c.moveTo(px, py); c.lineTo(e[0], e[1]); c.stroke(); }
+  c.strokeStyle = col; c.lineWidth = lw;
+  for (const e of [e1, e2]) { c.beginPath(); c.moveTo(px, py); c.lineTo(e[0], e[1]); c.stroke(); }
+  c.fillStyle = col; c.strokeStyle = dark; c.lineWidth = 2;
+  for (const e of [e1, e2]) { c.beginPath(); c.arc(e[0], e[1], lw * 1.1, 0, TAU); c.fill(); c.stroke(); }
+  // 틀: 작은 캔버스에 틀 안쪽 → 눈 높이 → 테두리 순으로 그려 붙인다
+  const U = hpx * DPR, w = Math.ceil(U * 1.7), hh = Math.ceil(U * 1.2), ox = w / 2, oy = U * 1.08;
+  if (!cupCv || cupCv.width < w || cupCv.height < hh) { cupCv = document.createElement('canvas'); cupCv.width = w; cupCv.height = hh; }
+  const g = cupCv.getContext('2d');
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cupCv.width, cupCv.height);
+  g.setTransform(U * dir, 0, 0, U, ox, oy);
+  g.fillStyle = cav;
+  for (const p of m.parts) { g.beginPath(); p(g); g.fill(); }
+  if (fill > 0) {
+    g.globalCompositeOperation = 'source-atop'; g.fillStyle = '#ffffff';
+    const top = -Math.min(1, fill) * 1.02;
+    g.beginPath(); g.moveTo(-1, 0.1); g.lineTo(-1, top);
+    for (let i = 0; i <= 8; i++) g.lineTo(-1 + i / 4, top + (fill < 1 ? Math.sin(i * 1.7 + st.time * 6) * 0.025 : 0));
+    g.lineTo(1, 0.1); g.closePath(); g.fill();
+  }
+  g.globalCompositeOperation = 'destination-over'; g.strokeStyle = rim; g.lineJoin = 'round'; g.lineWidth = 0.13;
+  for (const p of m.parts) { g.beginPath(); p(g); g.stroke(); }
+  g.globalCompositeOperation = 'source-over';
+  c.drawImage(cupCv, 0, 0, w, hh, x - ox / DPR, y - oy / DPR, w / DPR, hh / DPR);
+  c.restore();
+  if (fill >= 1) pill(c, '가득!', x, y - hpx * 1.12);
+}
+function drawDuckTop(c) {   // 눈 내리는 위에 그린다: 집게, 처음 안내, 꽥 말풍선
+  const d = st.drag;
+  if (d && d.kind === 'scoop') drawClamp(c, d.x, d.y, st.clampShape, duckH(st.clampSize) * duckS(d.y), d.dir, d.fill, 1);
+  else if (st.mode === 'duck' && st.phase === 'duck') {
+    const x = W / 2, y = Math.min((poseTop() + fieldBottom) / 2 + duckH(st.clampSize) * 0.4, fieldBottom - 6), h = duckH(st.clampSize) * duckS(y);
+    if (!st.scooped) {   // 처음 안내: 깜빡이는 집게
+      const p = (Math.sin(st.time * 3) + 1) / 2;
+      drawClamp(c, x, y, st.clampShape, h, 1, 0, 0.45 + 0.25 * p);
+      pill(c, '눈밭을 누른 채 끌어 보세요', x, y - h * 1.15 - 4);
+    } else if (st.time - st.sizePreviewT < 1.4) {   // 크기·모양을 바꾸면 잠깐 미리 보기
+      drawClamp(c, x, y, st.clampShape, h, 1, 0, 0.6 * clamp((1.4 - (st.time - st.sizePreviewT)) / 0.4, 0, 1));
+    }
+  }
+  for (const k of st.ducks) {
+    const bb = k.bubble; if (!bb || bb.t < 0) continue;
+    const p = duckPose(k), H = p.h * p.k, a = ease(bb.t / 0.15) * clamp((1.6 - bb.t) / 0.35, 0, 1);
+    if (a <= 0) continue;
+    c.save(); c.globalAlpha = a;
+    c.font = `800 ${Math.round(clamp(14 * S, 13, 17))}px ${FONT}`;
+    const tw = c.measureText(bb.text).width, w = tw + 18, h = 28;
+    const bx = clamp(k.x + k.dir * H * 0.12 - w / 2, 6, W - w - 6), by = Math.max(topUI, k.y + p.hop - H * 1.02 - h - 8);
+    c.fillStyle = '#fff'; c.strokeStyle = 'rgba(36,50,79,.15)'; c.lineWidth = 1.5;
+    rrectPath(c, bx, by, w, h, 12); c.fill(); c.stroke();
+    const tx = clamp(k.x, bx + 12, bx + w - 12);
+    c.beginPath(); c.moveTo(tx - 6, by + h - 1); c.lineTo(tx + 6, by + h - 1); c.lineTo(tx, by + h + 7); c.closePath(); c.fill();
+    c.fillStyle = C.ink; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(bb.text, bx + w / 2, by + h / 2 + 1);
+    c.restore();
+  }
+}
+function saySnd(k) {
+  const m = MOLDS[k.shape], f = duckPitch(k.size) * m.pitch;
+  if (sfx[m.snd]) sfx[m.snd](f);
+}
+function reactDuck(k) { k.wobT = 0; k.bubble = { text: MOLDS[k.shape].say, t: 0 }; saySnd(k); }
+function quackAll() {   // 왼쪽부터 차례로
+  [...st.ducks].sort((a, b) => a.x - b.x).forEach((k, i) => {
+    const t = -i * 0.08; k.wobT = t; k.bubble = { text: MOLDS[k.shape].say, t };
+    if (i < 12) setTimeout(() => saySnd(k), i * 80);
+  });
+}
+function duckCaption() {   // 사진 아래 글: 모양별 개수
+  const n = {}; for (const k of st.ducks) n[k.shape] = (n[k.shape] || 0) + 1;
+  const parts = Object.keys(MOLDS).filter(id => n[id]).map(id => `${MOLDS[id].name} ${n[id]}${MOLDS[id].unit}`);
+  return parts.length ? parts.join(' · ') : '눈오리';
+}
+// 입력: 눈오리를 누르면 옮기기(톡 누르면 꽥), 만들기 단계에서 빈 눈밭을 누르면 집게로 퍼기
+function duckDown(e, x, y) {
+  if (st.phase !== 'duck' && st.phase !== 'photo') return false;
+  const k = duckAt(x, y);
+  if (k) { st.drag = { kind: 'duck', id: e.pointerId, duck: k, sx: x, sy: y, ox: k.x - x, oy: k.y - y, moved: false, over: false }; return true; }
+  if (st.phase !== 'duck') return false;
+  const lift = e.pointerType === 'touch' ? 40 : 0, cy = y - lift;
+  if (cy < poseTop() - 6 * S || y > fieldBottom) return false;
+  if (st.ducks.length >= MAXD) { toast(`눈오리는 ${MAXD}개까지 만들 수 있어요. 막대로 끌어서 부수면 다시 만들 수 있어요`, 3.5); return false; }
+  st.drag = { kind: 'scoop', id: e.pointerId, x, y: clamp(cy, poseTop(), fieldBottom - 4), lift, fill: 0, dir: 1, acc: 0 };
+  sfx.crunch(0.06);
+  return true;
+}
+function duckMove(d, x, y) {
+  if (!d.moved && hypot(x - d.sx, y - d.sy) > 7) d.moved = true;
+  if (!d.moved) return;
+  const k = d.duck;
+  k.x = clamp(x + d.ox, 16, W - 16); k.y = clamp(y + d.oy, poseTop(), fieldBottom - 4); keepOnScreen(k);
+  if (d.lastX === undefined) d.lastX = x;
+  if (Math.abs(x - d.lastX) > 3) { k.dir = x > d.lastX ? 1 : -1; d.lastX = x; }   // 끄는 쪽을 본다
+  d.over = y > fieldBottom + 6;
+}
+function moveScoop(d, dt) {
+  const k = 1 - Math.exp(-dt * 26);
+  const tx = clamp(st.ptr.x, 12, W - 12), ty = clamp(st.ptr.y - d.lift, poseTop(), fieldBottom - 4);
+  const ox = d.x, oy = d.y;
+  d.x += (tx - d.x) * k; d.y += (ty - d.y) * k;
+  const dx = d.x - ox, dy = d.y - oy, dist = hypot(dx, dy);
+  if (Math.abs(dx) > 0.8) d.dir = dx > 0 ? 1 : -1;
+  if (dist < 0.05) return;
+  const r = duckH(st.clampSize) * duckS(d.y) * 0.55, steps = Math.max(1, Math.ceil(dist / (CELL * 0.5)));
+  let got = 0;
+  for (let s = 1; s <= steps; s++) got += consumeAt(ox + dx * s / steps, oy + dy * s / steps, r);
+  drawTrack(ox, oy, d.x, d.y, r * 0.75);
+  if (d.fill < 1 && got > 0) {
+    d.fill = Math.min(1, d.fill + got / scoopNeed(st.clampSize, d.y));
+    if (d.fill >= 1) { sfx.full(); puff(d.x, d.y - r * 0.6, 5, 0.5); }
+  }
+  d.acc += dist;
+  if (d.acc > 15 * S && st.time - st.lastCrunch > 0.05) { d.acc = 0; st.lastCrunch = st.time; sfx.crunch(got > 0 && d.fill < 1 ? 0.09 : 0.03); }
+}
+function duckUp(d, e) {
+  const cancel = e.type === 'pointercancel';
+  if (d.kind === 'duck') {
+    const k = d.duck;
+    if (!d.moved) { if (!cancel) reactDuck(k); return; }
+    if (d.over && !cancel) {   // 아래 막대에 놓으면 부서진다
+      const H = duckH(k.size) * duckS(k.y);
+      st.ducks = st.ducks.filter(o => o !== k);
+      puff(k.x, k.y - H * 0.4, 12, 1); sfx.drop();
+      if (!st.toldBreak) { st.toldBreak = true; toast(`${josa(MOLDS[k.shape].name, '이', '가')} 부서졌어요`, 2); }
+      refreshUI(); return;
+    }
+    puff(k.x, k.y, 4, 0.5); sfx.crunch(0.06);
+    return;
+  }
+  if (cancel) return;   // 퍼던 집게
+  const H = duckH(st.clampSize) * duckS(d.y);
+  if (d.fill < 0.2) {
+    puff(d.x, d.y - H * 0.3, 5, 0.6); sfx.crunch(0.05);
+    toast('집게에 눈이 모자라요. 하얀 눈 위를 더 끌어 주세요', 2.4);
+    return;
+  }
+  const k = makeDuck(st.clampShape, st.clampSize, d.x, d.y, d.dir, d.fill); keepOnScreen(k);
+  puff(k.x, k.y - H * 0.35, 9, 0.8); sfx.plop();
+  if (!st.scooped) { st.scooped = true; }
+  if (k.fill < 1 && !st.toldPartial) { st.toldPartial = true; toast('덜 채우면 덜 뭉친 눈처럼 엉성하게 나와요. 꽉 채우면 매끈해요', 3.5); }
+  else if (st.ducks.length === MAXD) toast(`${MAXD}개를 다 만들었어요! 사진 찍으러 가요`, 3);
+  refreshUI();
+}
+function drawCpIcon(id) {   // 쿠팡 링크의 노란 눈오리 집게 그림
+  const c = $(id).getContext('2d'), m = MOLDS.duck, col = m.color;
+  c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round';
+  for (const [w, k] of [[6, shade(col, -0.22)], [3.6, col]]) {
+    c.strokeStyle = k; c.lineWidth = w;
+    for (const e of [[43, 5], [46, 13]]) { c.beginPath(); c.moveTo(31, 22); c.lineTo(e[0], e[1]); c.stroke(); }
+  }
+  c.save(); c.translate(20, 42); c.scale(26, 26);
+  c.strokeStyle = shade(col, -0.08); c.lineWidth = 0.17; c.lineJoin = 'round';
+  for (const p of m.parts) { c.beginPath(); p(c); c.stroke(); }
+  paintMold(c, m, 1 / 26, []);
+  c.restore();
+}
+function drawDemoDuck() {   // 시작 화면의 눈오리 그림 (엄마와 아기)
+  const c = $('demoDuck').getContext('2d'); c.setTransform(2, 0, 0, 2, 0, 0);
+  c.fillStyle = C.shadow; ellipse(c, 50, 112, 36, 5); ellipse(c, 93, 120, 19, 3.5);
+  c.save(); c.translate(49, 112); c.scale(60, 60); paintMold(c, MOLDS.duck, 1 / 60, [[-0.2, -0.3, 0.02], [0.05, -0.18, 0.016]]); c.restore();
+  c.save(); c.translate(92, 120); c.scale(32, 32); paintMold(c, MOLDS.duck, 1 / 32, []); c.restore();
+}
+
 // ---------- 단계 ----------
 const MSG = {
   roll0: '눈덩이를 <b>누른 채로 끌어</b> 보세요. 하얀 눈 위를 구를수록 커져요.',
@@ -1604,17 +2091,27 @@ function setPhase(p, opt = {}) {
     if (!st.toldDeco) { st.toldDeco = true; toast('물건을 끌어다 붙여요. 톡 누르면 알아서 붙고, 붙인 걸 톡 누르면 색이 바뀌어요', 4.5); }
   } else if (p === 'done') {
     st.doneT = 0; hop(true); sfx.chime();
+  } else if (p === 'duck') {
+    if (opt.reset) resetDucks();
+    setTab('clamp');
+    if (!st.toldDuck) { st.toldDuck = true; toast('눈밭을 누른 채 끌면 집게에 눈이 차요. 꽉 채우고 손을 떼면 눈오리가 생겨요', 4.5); }
   } else if (p === 'photo') {
     st.doneT = 0; st.stampHit = false; st.sleighPass = -1; st.shoot = []; st.works = [];
-    setTab('bg'); greetAll();
-    if (!st.toldPhoto) { st.toldPhoto = true; toast('눈사람을 끌어서 자리를 잡고, 팻말을 눌러 이름을 지어 주세요', 4); }
+    setTab('bg');
+    if (st.mode === 'duck') {
+      quackAll();
+      if (!st.toldDuckPhoto) { st.toldDuckPhoto = true; toast('끌어서 자리를 잡고, 톡 누르면 꽥 해요', 3.5); }
+    } else {
+      greetAll();
+      if (!st.toldPhoto) { st.toldPhoto = true; toast('눈사람을 끌어서 자리를 잡고, 팻말을 눌러 이름을 지어 주세요', 4); }
+    }
   }
   if (p === 'decorate' && prev === 'stack') setTab('face');
   if (p !== 'done') st.bubble = null;
   refreshUI();
 }
 function resetAll() {
-  st.balls = []; st.items = []; st.done = []; st.falling = []; st.flights = []; st.tweens = []; st.main = null; st.bubble = null;
+  st.ducks = []; st.balls = []; st.items = []; st.done = []; st.falling = []; st.flights = []; st.tweens = []; st.main = null; st.bubble = null;
   st.rolledOnce = false; st.rollDist = 0; st.noGrow = 0;
   tctx.setTransform(1, 0, 0, 1, 0, 0); tctx.clearRect(0, 0, track.width, track.height);
   for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) grid[j * gw + i] = (j + 0.5) * CELL > horizon ? 1 : 0;
@@ -1624,48 +2121,67 @@ function resetAll() {
 }
 function hasStack() { return bases().some(b => b.above); }
 function refreshUI() {
-  const ph = st.phase, order = ['roll', 'stack', 'decorate', 'photo'], cur = ph === 'done' ? 2 : order.indexOf(ph);
-  document.querySelectorAll('#steps li').forEach(li => {
+  const duck = st.mode === 'duck';
+  const ph = st.phase, order = duck ? ['duck', 'photo'] : ['roll', 'stack', 'decorate', 'photo'], cur = ph === 'done' ? 2 : order.indexOf(ph);
+  $('steps').hidden = duck; $('stepsDuck').hidden = !duck;
+  document.querySelectorAll(duck ? '#stepsDuck li' : '#steps li').forEach(li => {
     const i = order.indexOf(li.dataset.p);
     li.classList.toggle('on', i === cur); li.classList.toggle('done', i < cur);
   });
   $('top').classList.toggle('off', ph === 'title');
   bar.classList.toggle('off', ph === 'title');
-  const shelfShown = ph === 'decorate' || ph === 'photo';   // 사진 단계에선 선반에 배경만
+  const shelfShown = ph === 'decorate' || ph === 'photo' || ph === 'duck';   // 사진 단계에선 선반에 배경만, 눈오리는 집게 모양
   infoEl.classList.toggle('hide', shelfShown); decoEl.classList.toggle('hide', !shelfShown);
-  tabsEl.hidden = ph === 'photo'; $('decoHint').hidden = ph === 'photo'; $('ptools').hidden = ph !== 'photo';
-  const canMore = st.done.length + (st.main ? 1 : 0) < 3;
+  tabsEl.hidden = ph === 'photo' || ph === 'duck'; $('sizer').hidden = ph !== 'duck';   // 탭 줄은 늘 한 칸을 차지해야 단계가 바뀔 때 아래 막대 높이가 안 변한다
+  $('decoHint').hidden = ph === 'photo'; $('ptools').hidden = ph !== 'photo';
+  $('cpBar').hidden = !(duck && COUPANG_DUCK && (ph === 'duck' || ph === 'photo'));   // 눈오리 모드에서만, 두 단계 다
+  const hint = ph === 'duck' ? DUCK_HINT : DECO_HINT;
+  if ($('decoHint').textContent !== hint) $('decoHint').textContent = hint;
+  $('greetBtn').querySelector('span').textContent = duck ? '다 같이 꽥' : '다 같이 인사';
+  $('ptools').querySelector('.phint').textContent = duck ? '끌어서 자리 옮기기 · 톡 누르면 꽥 · 아래 막대로 끌면 부서져요' : '끌어서 자리 옮기기 · 팻말 눌러 이름 짓기';
+  const canMore = duck ? st.ducks.length < MAXD : st.done.length + (st.main ? 1 : 0) < 3;
   let m = '';
   if (ph === 'roll') m = !st.rolledOnce ? MSG.roll0 : !st.balls.length ? MSG.rollMore : st.balls.length < 3 ? MSG.roll1 + ` (지금 ${st.balls.length}개)` : MSG.roll3;
   else if (ph === 'stack') m = hasStack() ? MSG.stack1 : MSG.stack0;
   else if (ph === 'done') m = '<b>완성!</b> ' + (canMore ? '친구를 하나 더 만들거나, 다 만들었으면 사진 찍으러 가요.' : '이제 다 같이 사진 찍으러 가요.');
   if (msgEl.innerHTML !== m) msgEl.innerHTML = m;
-  const L = { roll: [null, '쌓으러 가기'], stack: ['다시 굴리기', '꾸미러 가기'], decorate: ['다시 쌓기', '완성!'], done: ['더 꾸미기', '다 만들었어요'], photo: [null, '사진 저장'], title: [null, ''] }[ph];
+  const L = { roll: [null, '쌓으러 가기'], stack: ['다시 굴리기', '꾸미러 가기'], decorate: ['다시 쌓기', '완성!'], done: ['더 꾸미기', '다 만들었어요'], photo: [null, '사진 저장'], duck: [null, '사진 찍으러 가기'], title: [null, ''] }[ph];
   backBtn.hidden = !L[0]; if (L[0]) backBtn.textContent = L[0];
   nextBtn.hidden = !L[1]; if (L[1]) nextBtn.textContent = L[1];
-  nextBtn.disabled = ph === 'roll' ? st.balls.length < 2 : ph === 'stack' ? !hasStack() : false;
+  nextBtn.disabled = ph === 'roll' ? st.balls.length < 2 : ph === 'stack' ? !hasStack() : ph === 'duck' ? !st.ducks.length : false;
   moreBtn.hidden = !((ph === 'done' || ph === 'photo') && canMore);
-  restartBtn.hidden = ph !== 'photo';
+  moreBtn.textContent = duck ? '더 만들기' : '하나 더 만들기';
+  restartBtn.hidden = !(ph === 'photo' || (ph === 'duck' && st.ducks.length > 0));
 }
 nextBtn.addEventListener('click', () => {
   if (nextBtn.disabled) return;
   const ph = st.phase;
   if (ph === 'roll') setPhase('stack');
+  else if (ph === 'duck') setPhase('photo');
   else if (ph === 'stack') setPhase('decorate');
   else if (ph === 'decorate') setPhase('done');
   else if (ph === 'done') goPhoto();
   else if (ph === 'photo') savePhoto();
 });
-moreBtn.addEventListener('click', oneMore);
-$('greetBtn').addEventListener('click', greetAll);
+moreBtn.addEventListener('click', () => { if (st.mode === 'duck') setPhase('duck'); else oneMore(); });
+$('greetBtn').addEventListener('click', () => { if (st.mode === 'duck') quackAll(); else greetAll(); });
 backBtn.addEventListener('click', () => {
   const ph = st.phase;
   if (ph === 'stack') setPhase('roll');
   else if (ph === 'decorate') setPhase('stack');
   else if (ph === 'done') setPhase('decorate');
 });
-restartBtn.addEventListener('click', () => { st.phase = 'title'; setPhase('roll'); });
-$('startBtn').addEventListener('click', () => { audioInit(); $('startScreen').hidden = true; setPhase('roll'); });
+restartBtn.addEventListener('click', () => { if (st.mode === 'duck') setPhase('duck', { reset: true }); else { st.phase = 'title'; setPhase('roll'); } });
+// 시작 화면: 눈사람 / 눈오리 고르기. 놀다가 집 버튼으로 다시 열면 '하던 것 계속하기'로 돌아갈 수 있다
+function startMode(mode) {
+  audioInit(); $('startScreen').hidden = true; $('startClose').hidden = true;
+  st.drag = null; st.mode = mode; st.phase = 'title';
+  if (mode === 'duck') setPhase('duck', { reset: true }); else setPhase('roll');
+}
+$('startBtn').addEventListener('click', () => startMode('snowman'));
+$('duckBtn').addEventListener('click', () => startMode('duck'));
+$('homeBtn').addEventListener('click', () => { st.drag = null; $('startClose').hidden = st.phase === 'title'; $('startScreen').hidden = false; });
+$('startClose').addEventListener('click', () => { $('startScreen').hidden = true; });
 
 // ---------- 배경 고르기 ----------
 const themeSheet = $('themeSheet');
@@ -1722,22 +2238,38 @@ function photoNames() { return [...st.done].sort((a, b) => frozenXf(a).x - froze
 function makePhoto() {
   st.capturing = true; draw(); st.capturing = false;   // '이름 짓기' 안내 팻말을 뺀 장면을 한 번 더 그려서 찍는다
   const sw = cv.width, sh = Math.min(cv.height, Math.round((fieldBottom + 4) * DPR)), base = Math.min(sw, sh);
-  const pad = Math.round(base * 0.045), capH = Math.round(base * 0.16);
+  const names = st.mode === 'duck' ? [] : photoNames(), total = st.done.length + (st.main ? 1 : 0);
+  const caption = st.mode === 'duck' ? duckCaption() : names.length ? names.join(' · ') : total > 1 ? '우리 눈사람' : '나의 눈사람';
+  // 휴대폰(좁은 화면)에서 한 줄에 안 들어가면 ' · ' 사이를 끊어 길이가 비슷한 두 줄로. PC 는 한 줄 그대로
+  const mc = document.createElement('canvas').getContext('2d'), fs0 = Math.round(base * 0.055);
+  mc.font = `800 ${fs0}px ${FONT}`;
+  let lines = [caption];
+  if (W <= 760 && mc.measureText(caption).width > sw * 0.9 && caption.includes(' · ')) {
+    const parts = caption.split(' · ');
+    let best = 1, diff = Infinity;
+    for (let i = 1; i < parts.length; i++) {
+      const dd = Math.abs(mc.measureText(parts.slice(0, i).join(' · ')).width - mc.measureText(parts.slice(i).join(' · ')).width);
+      if (dd < diff) { diff = dd; best = i; }
+    }
+    lines = [parts.slice(0, best).join(' · '), parts.slice(best).join(' · ')];
+  }
+  st.lastCaption = lines;   // 확인 도구용
+  const two = lines.length > 1;
+  const pad = Math.round(base * 0.045), capH = Math.round(base * (two ? 0.23 : 0.16));
   const P = document.createElement('canvas'); P.width = sw + pad * 2; P.height = sh + pad + capH;
   const c = P.getContext('2d');
   c.fillStyle = '#fcfcfa'; c.fillRect(0, 0, P.width, P.height);
   c.drawImage(cv, 0, 0, sw, sh, pad, pad, sw, sh);
   c.strokeStyle = 'rgba(0,0,0,.06)'; c.lineWidth = 2; c.strokeRect(pad, pad, sw, sh);
-  const names = photoNames(), total = st.done.length + (st.main ? 1 : 0);
-  const caption = names.length ? names.join(' · ') : total > 1 ? '우리 눈사람' : '나의 눈사람';
-  let fs = Math.round(base * 0.055);
+  let fs = fs0;
   c.font = `800 ${fs}px ${FONT}`;
-  while (c.measureText(caption).width > sw * 0.9 && fs > 10) { fs -= 2; c.font = `800 ${fs}px ${FONT}`; }
+  while (lines.some(t => c.measureText(t).width > sw * 0.9) && fs > 10) { fs -= 2; c.font = `800 ${fs}px ${FONT}`; }
   c.fillStyle = '#2e3a55'; c.textAlign = 'center'; c.textBaseline = 'middle';
-  c.fillText(caption, P.width / 2, sh + pad + capH * 0.42);
+  lines.forEach((t, i) => c.fillText(t, P.width / 2, sh + pad + capH * (two ? 0.27 + i * 0.27 : 0.42)));
   const d = new Date(), date = `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
   c.font = `600 ${Math.round(base * 0.028)}px ${FONT}`; c.fillStyle = '#8a94a8';
-  c.fillText(`${date} · ${theme.name}`, P.width / 2, sh + pad + capH * 0.75);
+  c.fillText(`${date} · ${theme.name}`, P.width / 2, sh + pad + capH * (two ? 0.82 : 0.75));
+  if (st.mode === 'duck') return { canvas: P, file: `눈오리_${st.ducks.length}_${date.replace(/\./g, '')}.png` };
   return { canvas: P, file: `눈사람_${(names.join('_') || '사진').replace(/[\\/:*?"<>|\s]/g, '')}_${date.replace(/\./g, '')}.png` };
 }
 function savePhoto() {
@@ -1748,7 +2280,7 @@ function savePhoto() {
     photoURL = URL.createObjectURL(blob);
     $('photoImg').src = photoURL; $('photoSave').href = photoURL; $('photoSave').download = file;
     $('photoSheet').hidden = false;
-    startCoupang();
+    showAd();
     sfx.pop(980);
   }, 'image/png');
 }
@@ -1757,12 +2289,22 @@ function savePhoto() {
 // 사진 저장 창을 처음 열 때만 쿠팡 스크립트(g.js)를 불러온다. 놀이하는 동안에는 쿠팡으로 아무것도 안 간다.
 // 막히거나 상품이 없으면 문구까지 통째로 숨긴다. id 를 0 으로 두면 광고가 꺼진다.
 const COUPANG = { id: 1074323, trackingCode: 'AF6476152', template: 'carousel', width: 680, height: 70 };
-let cpStarted = false;
+// 눈오리 사진 창에는 배너 대신 '진짜 눈오리 집게' 상품 링크 (2026-12-30 사용자가 준 링크). 비우면 눈오리도 배너.
+// 링크는 누를 때만 쿠팡으로 가므로 창을 열어도 쿠팡 스크립트를 부르지 않는다
+const COUPANG_DUCK = 'https://link.coupang.com/a/jTz1DBnR5E';
+let cpStarted = false, cpFailed = false;
+function showAd() {   // 사진 저장 창을 열 때: 눈오리는 집게 상품 링크, 눈사람은 상품 배너
+  const box = $('cp'), panel = box.parentElement, duck = st.mode === 'duck' && !!COUPANG_DUCK;
+  $('cpDuck').hidden = !duck; $('cpSlot').hidden = duck; $('cpData').hidden = duck;
+  const on = duck || (!!COUPANG.id && !cpFailed);
+  box.hidden = !on; panel.classList.toggle('has-cp', on);
+  if (!duck) startCoupang();
+}
 function startCoupang() {
   if (cpStarted || !COUPANG.id) return;
   cpStarted = true;
   const box = $('cp'), slot = $('cpSlot'), panel = box.parentElement;
-  const hide = () => { box.hidden = true; panel.classList.remove('has-cp'); };
+  const hide = () => { cpFailed = true; if (!$('cpDuck').hidden) return; box.hidden = true; panel.classList.remove('has-cp'); };   // 눈오리 링크를 보여 주는 중이면 그대로
   box.hidden = false; panel.classList.add('has-cp');
   const avail = Math.floor(slot.getBoundingClientRect().width);
   const width = avail > 0 ? Math.min(COUPANG.width, avail) : COUPANG.width;
@@ -1773,7 +2315,7 @@ function startCoupang() {
   sc.onload = () => {
     const timer = setTimeout(() => {   // 15초 안에 안 붙으면 빈 자리를 치운다 (창을 닫아 둔 상태면 크기를 못 재니 iframe 이 있는지만 본다)
       const f = slot.querySelector('iframe');
-      if (!f || (!$('photoSheet').hidden && !f.offsetWidth)) hide();
+      if (!f || (!$('photoSheet').hidden && !slot.hidden && !f.offsetWidth)) hide();
     }, 15000);
     try {
       new window.PartnersCoupang.G({
@@ -1799,6 +2341,7 @@ cv.addEventListener('pointerdown', e => {
   if (st.drag || st.phase === 'title' || st.tweens.length) return;
   const x = e.clientX, y = e.clientY;
   st.ptr = { x, y };
+  if (st.mode === 'duck') { if (duckDown(e, x, y)) { try { cv.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); } return; }
   if (st.phase === 'roll') {
     let b = hitBall(x, y, drawOrder());
     if (!b) {
@@ -1841,6 +2384,7 @@ window.addEventListener('pointermove', e => {
   if (!d) { if (e.pointerType === 'mouse' && e.target === cv) hoverCursor(e.clientX, e.clientY); return; }
   if (e.pointerId !== d.id) return;
   st.ptr = { x: e.clientX, y: e.clientY };
+  if (d.kind === 'duck') duckMove(d, e.clientX, e.clientY);
   if (d.kind === 'pose') {
     if (!d.moved && hypot(e.clientX - d.sx, e.clientY - d.sy) > 7) d.moved = true;
     if (d.moved) { d.d.t = 1; d.d.pos = { x: clamp(e.clientX + d.ox, 16, W - 16), y: clamp(e.clientY + d.oy, poseTop(), fieldBottom - 4) }; }
@@ -1857,6 +2401,7 @@ function needsArm(type) { return ITEM[type].kind === 'hand'; }
 function endDrag(e) {
   const d = st.drag; if (!d || e.pointerId !== d.id) return;
   st.drag = null;
+  if (d.kind === 'scoop' || d.kind === 'duck') { duckUp(d, e); return; }
   if (d.kind === 'pose') {
     if (d.moved) { const f = frozenXf(d.d); puff(f.x, f.y, 5, 0.5 * f.s); sfx.crunch(0.06); }
     else if (e.type !== 'pointercancel') { if (d.part === 'sign') openName(d.d.base); else greetOne(d.d); }
@@ -1892,7 +2437,8 @@ shelfEl.addEventListener('contextmenu', e => e.preventDefault());
 let lastCursor = '';
 function hoverCursor(x, y) {
   let c = '';
-  if (st.phase === 'roll' || st.phase === 'stack') c = hitBall(x, y, drawOrder()) ? 'grab' : '';
+  if (st.mode === 'duck') c = duckAt(x, y) ? 'grab' : '';
+  else if (st.phase === 'roll' || st.phase === 'stack') c = hitBall(x, y, drawOrder()) ? 'grab' : '';
   else if (st.phase === 'decorate') c = hitItem(x, y) ? 'grab' : '';
   else if (st.phase === 'done') c = (st.main && hitBall(x, y, chain(st.main))) || entryAt(x, y) ? 'pointer' : '';
   else if (st.phase === 'photo') { const h = entryAt(x, y); c = !h ? '' : h.part === 'sign' ? 'pointer' : 'grab'; }
@@ -2090,6 +2636,8 @@ function update(dt) {
     b.x += (tx - b.x) * k; b.y += (ty - b.y) * k; layoutStack(b);
     d.target = findStackTarget(b);
   }
+  if (d && d.kind === 'scoop') moveScoop(d, dt);
+  for (const k of st.ducks) { k.born += dt; k.wobT += dt; if (k.bubble) { k.bubble.t += dt; if (k.bubble.t > 1.6) k.bubble = null; } }
   for (const b of st.balls) if (b.squash) { b.squash *= Math.exp(-dt * 9); if (b.squash < 0.002) b.squash = 0; }
   for (const f of st.falling) { f.vy += 1700 * S * dt; f.x += f.vx * dt; f.y += f.vy * dt; f.a += f.vr * dt; }
   st.falling = st.falling.filter(f => {
@@ -2193,6 +2741,7 @@ function draw() {
     ctx.fillStyle = C.shadow; ellipse(ctx, lb.x, gy, lb.r * 0.92 * k, lb.r * 0.2 * k);
     drawStack(ctx, lb, 0, true);
   }
+  drawDucks(ctx);
   if (st.phase === 'roll' && st.hintBall && !st.rolledOnce && st.balls.includes(st.hintBall)) {
     const b = st.hintBall, p = (Math.sin(st.time * 3) + 1) / 2;
     ctx.strokeStyle = `rgba(43,58,103,${0.25 + 0.3 * p})`; ctx.lineWidth = 2; ctx.setLineDash([5, 6]);
@@ -2210,6 +2759,7 @@ function draw() {
   ctx.fillStyle = '#ffffff';
   for (const f of st.flakes) { ctx.globalAlpha = f.a; circle(ctx, f.x, f.y, f.r); }
   ctx.globalAlpha = 1;
+  drawDuckTop(ctx);
   drawEntryBubbles(ctx);
   drawBubble(ctx);
 
@@ -2283,6 +2833,24 @@ for (const th of THEMES) {   // 배경 탭: 누르면 바로 바뀐다 (끌기 �
   btn.addEventListener('click', () => { setTheme(th.id); toast('배경: ' + th.name, 1.6); });
   shelfEl.appendChild(btn);
 }
+for (const id of Object.keys(MOLDS)) {   // 집게 모양: 누르면 고른다
+  const m = MOLDS[id], btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'item clamp'; btn.title = m.short + ' 집게'; btn.setAttribute('aria-label', m.short + ' 집게');
+  btn.dataset.tab = 'clamp'; btn.dataset.shape = id; btn.setAttribute('aria-pressed', id === st.clampShape ? 'true' : 'false');
+  btn.style.setProperty('--tint', shade(m.color, 0.8)); btn.style.setProperty('--tint-line', shade(m.color, 0.45));
+  const c = document.createElement('canvas'); c.width = 96; c.height = 96;
+  const g = c.getContext('2d'); g.setTransform(56, 0, 0, 56, 48, 76);
+  paintMold(g, m, 1 / 56, []);
+  btn.appendChild(c);
+  btn.addEventListener('click', () => {
+    st.clampShape = id; st.sizePreviewT = st.time; sfx.pop(700);
+    shelfEl.querySelectorAll('.item.clamp').forEach(b => b.setAttribute('aria-pressed', b.dataset.shape === id ? 'true' : 'false'));
+  });
+  shelfEl.appendChild(btn);
+}
+// 슬라이드 바: 끄는 동안 눈밭 가운데에 그 크기의 집게를 잠깐 보여 준다
+$('sizeSlider').addEventListener('input', e => { audioInit(); st.clampSize = +e.target.value; st.sizePreviewT = st.time; });
+$('sizeSlider').addEventListener('change', e => { st.clampSize = +e.target.value; st.sizePreviewT = st.time; sfx.pop(660 * duckPitch(st.clampSize)); });
 function setTab(id) {
   tab = id;
   tabsEl.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === id ? 'true' : 'false'));
@@ -2308,14 +2876,18 @@ function drawDemo() {   // 시작 화면의 눈사람 그림
 let resizeTimer = 0;
 window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { if (innerWidth !== W || innerHeight !== H) layout(); }, 120); });
 layout();
-drawDemo();
+drawDemo(); drawDemoDuck(); drawCpIcon('cpDuckIcon'); drawCpIcon('cpBarIcon');
+$('cpDuck').href = $('cpBarLink').href = COUPANG_DUCK || '#';
 refreshUI();
 // 글꼴이 늦게 받아져 아래 막대 높이가 바뀌면 눈밭 크기를 다시 맞춘다
 if (window.ResizeObserver) new ResizeObserver(() => { if (bar.offsetHeight !== barH) layout(); }).observe(bar);
 requestAnimationFrame(frame);
 
 // 확인 도구용 (tools/shots.js)
-window.SNOWMAN = { st, get L() { return { W, H, S, gy, horizon, fieldBottom, backY, rMax, r0, rollTop: rollTop(), poseTop: poseTop() }; }, get theme() { return theme.id; }, pose, chain,
+window.SNOWMAN = { st, get mode() { return st.mode; },
+  addDuck(shape, size, x, y, dir) { const k = makeDuck(shape, size, x, y, dir, 1); k.born = 1; return k.id; },   // 썸네일(og.png) 찍을 때만 쓴다
+  ducks() { return st.ducks.map(k => { const s = duckS(k.y), h = duckH(k.size) * s; return { id: k.id, shape: k.shape, size: k.size, x: k.x, y: k.y, h, midY: k.y - h * 0.45, fill: k.fill, rough: +(1 - k.fill).toFixed(2), crumbs: k.crumbs.length, dir: k.dir, bubble: k.bubble && k.bubble.text }; }); },
+  get L() { return { W, H, S, gy, horizon, fieldBottom, backY, rMax, r0, rollTop: rollTop(), poseTop: poseTop() }; }, get theme() { return theme.id; }, pose, chain,
   entries() { return st.done.map(d => { const f = frozenXf(d), ch = chain(d.base), sg = d.base._sign, top = ch[ch.length - 1];
     return { id: d.base.id, x: f.x, y: f.y, s: f.s, name: d.base.name, headY: f.y + (top.y - d.base.y - d.base.r) * f.s, midY: f.y - d.base.r * f.s,
              sign: sg && { x: f.x + (sg.x + sg.w / 2 - d.base.x) * f.s, y: f.y + (sg.y + sg.h * 0.3 - d.base.y - d.base.r) * f.s }, bubble: d.bubble && d.bubble.text }; }); } };
