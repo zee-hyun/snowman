@@ -1170,7 +1170,9 @@ function layout() {
   horizon = Math.round(topUI + (fieldBottom - topUI) * 0.28);
   gy = fieldBottom - Math.round(16 * S);
   backY = Math.round(horizon + (gy - horizon) * 0.36);   // 다 만든 눈사람이 물러나 서는 줄
-  rMax = Math.min(86 * S, W * 0.145, (gy - topUI - 8) / 6.4);
+  // 최대 크기: 휴대폰은 폭(19%), PC 는 높이가 정한다. 높이는 '다 큰 눈덩이 2개 + 모자'가 들어가는 만큼 (5.2배).
+  // 다 큰 눈덩이 3개를 쌓아 넘치면 꾸미러 갈 때 fitStack() 이 통째로 줄인다
+  rMax = Math.min(100 * S, W * 0.19, (gy - topUI - 8) / 5.2);
   r0 = rMax * 0.24;
   DV = (rMax * rMax - r0 * r0) / (0.45 * 22 * rMax);
   buildBg();
@@ -1380,8 +1382,22 @@ function lineup() {
 function findMain() {
   return bases().sort((a, b) => chain(b).length - chain(a).length || stackHalf(b) - stackHalf(a))[0] || null;
 }
+// 다 큰 눈덩이를 셋 다 쌓으면 화면 위로 넘친다 → 모자 자리(머리 반지름만큼)까지 들어가게 눈사람을 통째로 줄인다.
+// 붙인 물건은 눈덩이 크기에 맞춰 그려지므로 같이 줄어든다
+function fitStack(m) {
+  const ch = chain(m), head = ch[ch.length - 1];
+  let h = head.r;
+  ch.forEach((b, i) => { h += 2 * b.r - (i ? overlap(ch[i - 1], b) : 0); });
+  const room = gy - topUI - 8;
+  if (h <= room) return false;
+  const k = room / h;
+  for (const b of ch) b.r *= k;
+  m.y = gy - m.r; layoutStack(m);
+  return true;
+}
 function centerMain() {
   const m = findMain(); st.main = m; if (!m) return;
+  fitStack(m);
   const ivs = [{ c: W / 2, hw: stackHalf(m) }];
   tweenTo(m, W / 2, gy - m.r, 0.45, 'out');
   for (const b of bases().filter(b => b !== m).sort((a, b) => Math.abs(a.x - W / 2) - Math.abs(b.x - W / 2))) {
